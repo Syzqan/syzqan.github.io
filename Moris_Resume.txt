@@ -1,0 +1,94 @@
+NHAM SY QUAN (MORIS)
+Ho Chi Minh City, Vietnam | 0328 628 108 | nsqnpt12012809@gmail.com | https://www.linkedin.com/in/syzqan/
+================================================================================
+
+ABOUT
+-----
+Mechanical Engineering freshman at Industrial University of Ho Chi Minh City (IUH),
+working part-time in Vietnamese/English audio transcription, ASR refinement, AI
+prompt & image evaluation, and linguistic QA. Native Vietnamese speaker (covering
+Northern, Central, and Southern accents) with B2-C1 English and 14 passed OneForma
+(Centific) certifications, seeking remote AI training, speech annotation,
+translation QA, and content evaluation projects.
+
+EXPERIENCE & PROJECTS
+---------------------
+Speech & Audio Data Annotator (ASR Refine / Caption Annotation) | Now (Freelance / Remote)
+Thoth AI (collaborating via Lark workspace)
+- Review Vietnamese multi-speaker video and audio datasets to identify speaker
+  sequence and classify regional accents (Northern / Hanoi, Central, Southern /
+  Saigon) for Automatic Speech Recognition (ASR) refinement.
+- Handle edge cases such as overlapping dialogue, single-speaker clips, and
+  non-native/foreign-tinted speech with clear QA documentation and comments.
+- Follow evolving annotation guidelines with high accuracy and submit structured
+  QA deliverables on schedule.
+
+Vietnamese Audio Transcriber & Annotator | Nov 2026 - Dec 2026 (Completed)
+Babel Audio (VI-Emotion-TX-Improv, Remote)
+- Transcribe short Vietnamese clips word-for-word from Northern and Southern
+  speakers, fixing auto-transcript mistakes, regional words, and punctuation.
+- Tag non-speech sounds (breaths, sighs, chuckles, throat-clearing, pauses) and
+  voice tone shifts, plus format numbers, times, and dates with {PRO:} tags.
+- Rate synthetic and recorded audio clips on whether the voice sounds natural
+  and matches the given emotion prompt.
+
+AI Image & Data Evaluator | Dec 2026 - Present
+Toloka (Remote)
+- Evaluate AI-generated and edited images in side-by-side preference tasks
+  ("Which image is better?"), assessing visual quality, prompt adherence, and
+  artifacts.
+- Complete platform onboarding, quality checks, and mobile/desktop data
+  collection workflows according to project rubrics.
+
+AI Prompt Testing & Fact-Checking | 2026 - Present
+Independent / Study Workflow
+- Test different prompt phrasings on ChatGPT and Gemini for coursework, checking
+  answers line by line against textbooks to spot wrong facts or made-up details.
+
+English-Vietnamese Study Notes & Proofreading | 2025 - Present
+IUH Study Groups
+- Read English engineering materials and write clear Vietnamese study notes;
+  proofread group essays and lab reports for grammar, punctuation, and grading
+  rubrics.
+
+EDUCATION
+---------
+Industrial University of Ho Chi Minh City (IUH) | 2026 - 2031
+B.Eng. in Mechanical Engineering (Ho Chi Minh City, Vietnam)
+Alumnus of THPT Tran Bien (Tran Bien High School)
+
+SKILLS & LANGUAGES
+------------------
+Languages: Vietnamese (Native; Northern, Central & Southern accents),
+           English (B2-C1 reading and writing)
+AI & Data Work: Audio/Video Annotation, ASR Data Labeling, Vietnamese Regional
+  Accent Classification (North/Central/South), Verbatim Audio Transcription
+  (EN & VI), Sound & Emotion Tagging, {PRO:} Number Formatting, Audio & Dubbing
+  Quality Rating, EN-VI Translation QA, AI Prompt & Query Intent Grading,
+  Side-by-Side Image Evaluation, Quality Assurance (QA), Guideline Adherence,
+  Fact-Checking
+Tools & Platforms: Thoth AI, Lark Suite / Spreadsheets, OneForma (Centific),
+  UHRS, Babel Audio, Toloka, MS Word & Excel, Basic CAD Drafting, Markdown,
+  Basic Python & Terminal Commands, Fast Telex Typing
+
+CERTIFICATIONS — ONEFORMA (CENTIFIC), 14/14 PASSED
+--------------------------------------------------
+100%
+- Project Echo - Audio Transcription (English): 100%
+- Project Echo - Audio Quality Evaluation: 100%
+- ISAAC - Monolingual Check Project (Vietnamese): 100%
+- ISAAC - Language Proficiency: Reading (VI): 100%
+- Gaia - Language Proficiency: Reading (vi-VN): 100%
+- Navigating UHRS: A Beginner's Guide: 100%
+
+90% - 96%
+- Polaris - Language Proficiency: Grammar (VI): 96%
+- Jade - FollowUp Prompt Evaluation: 95%
+- Atlantis Fundamentals: Query Intent: 92%
+- Isaac - Translation (EN-VI): 90%
+- Polaris - Language Proficiency: Reading (VI): 90%
+
+80% - 89%
+- Jungle - VI Audio Transcription Linguistic Test: 89.33%
+- Gaia - Language Proficiency: Grammar (vi-VN): 88%
+- Benjamin/Tantalus - Overlay Text Extraction in Video: 80%
