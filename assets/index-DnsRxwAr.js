@@ -189,6 +189,28 @@ Please change the parent <Route path="${e}"> to <Route path="${e===`/`?`*`:`${e}
         .p3-name-tag span:first-child {
           color: rgba(0, 0, 0, 0.86);
         }
+
+        @media (max-width: 768px) {
+          .p3-name-tag {
+            top: 20px;
+            left: 20px;
+            font-size: 56px;
+          }
+          .p3-menu {
+            margin-left: 20px;
+            margin-top: 64px;
+            gap: 12px;
+          }
+          .p3-row {
+            margin-left: 0 !important;
+          }
+          .p3-label-base {
+            font-size: clamp(34px, 10vw, 44px) !important;
+          }
+          .p3-hint {
+            display: none;
+          }
+        }
       `}),(0,Z.jsxs)(`div`,{className:`p3-overlay`,children:[(0,Z.jsx)(`div`,{className:`p3-name-tag`,children:`Moris`}),(0,Z.jsx)(`div`,{className:`p3-stripe`}),(0,Z.jsx)(`div`,{className:`p3-stripe2`}),(0,Z.jsx)(`nav`,{className:`p3-menu`,children:wp.map((n,i)=>{let o=t===i,c=Math.abs(i-t),l=o?1:Math.max(.5,1-c*.2),u=n.label.length*n.fontSize*.6+80,d=n.fontSize*.94,f=Tp[i]??Tp[0];return(0,Z.jsxs)(`a`,{href:`#`,className:`p3-row ${o?`active`:``} ${r?`mounted`:``}`,style:{marginLeft:n.offsetX,marginTop:n.offsetY,transitionDelay:r?`${i*80}ms`:`0ms`},onClick:t=>{t.preventDefault(),e?.(n.page)},onMouseEnter:()=>s(i),"aria-current":o?`page`:void 0,children:[(0,Z.jsx)(`div`,{className:`p3-glow`}),(0,Z.jsxs)(`div`,{className:`p3-skew-wrap`,style:{transform:`skewX(${n.skew}deg) skewY(${n.skewY}deg)`},children:[(0,Z.jsx)(`div`,{className:`p3-shadow-tri${o?` pop`:``}`,style:{width:u,height:d,clipPath:f(u,d)}},o?`pop-${i}-${a}`:`idle-${i}`),(0,Z.jsx)(`div`,{className:`p3-highlight`,style:{width:u,height:d,clipPath:f(u,d),transform:`translateY(-50%) scaleX(${o?1:0})`}}),(0,Z.jsxs)(`div`,{className:`p3-label-wrap`,style:{opacity:l},children:[(0,Z.jsx)(`span`,{className:`p3-label-base p3-label-dark`,style:{fontSize:n.fontSize},children:n.label}),(0,Z.jsx)(`span`,{className:`p3-label-base p3-label-bright`,style:{fontSize:n.fontSize,clipPath:f(u,d)},children:n.label})]})]})]},n.id)})}),(0,Z.jsxs)(`div`,{className:`p3-hint ${r?`mounted`:``}`,children:[(0,Z.jsxs)(`div`,{className:`p3-hint-row`,children:[(0,Z.jsx)(`span`,{className:`p3-hint-key`,children:`↑↓`}),(0,Z.jsx)(`span`,{children:`NAVIGATE`})]}),(0,Z.jsxs)(`div`,{className:`p3-hint-row`,children:[(0,Z.jsx)(`span`,{className:`p3-hint-key`,children:`↵`}),(0,Z.jsx)(`span`,{children:`CONFIRM`})]})]})]})]})}var Dp=[{id:`i`,badge:`I`,title:`EDUCATION`,subtitle:`IUH / Mechanical Eng.`,rank:1},{id:`ii`,badge:`II`,title:`SKILLS`,subtitle:`ASR / Audio / QA / EN-VI`,rank:4},{id:`iii`,badge:`III`,title:`CERTS`,subtitle:`14 OneForma Passed`,rank:5},{id:`iv`,badge:`IV`,title:`EXPERIENCE`,subtitle:`Thoth AI / Babel / Toloka`,rank:5}],Op=[{index:`01`,title:`EDUCATION LOG`,progress:`YR 1`,rows:[{index:`01`,title:`Industrial University of Ho Chi Minh City (IUH)`,status:`ACTIVE`},{index:`02`,title:`THPT Trấn Biên (Trấn Biên High School)`,status:`ALUMNI`},{index:`03`,title:`B.Eng. in Mechanical Engineering`,status:`2026–2031`},{index:`04`,title:`English (Reading & Writing)`,status:`B2-C1`}],bullets:[`- Nhâm Sỹ Quân (Moris) — Freshman in Mechanical Engineering at Industrial University of Ho Chi Minh City (IUH); alumnus of THPT Trấn Biên.`,`- Writes and proofreads EN–VI engineering notes, essays, and lab reports for study groups.`,`- Works remotely part-time in Vietnamese/English speech annotation, ASR refinement, and linguistic QA.`]},{index:`02`,title:`SKILLS & TOOLS`,progress:`MAX`,rows:[{index:`01`,title:`ASR & Audio/Video Annotation`,status:`CORE`},{index:`02`,title:`Vietnamese Accent Classification (N/C/S)`,status:`CORE`},{index:`03`,title:`Image & Prompt Evaluation QA`,status:`CORE`},{index:`04`,title:`Lark Suite / Excel / Python CLI`,status:`READY`}],bullets:[`- Verbatim EN/VI transcription, sound & emotion tagging, and {PRO:} number/time/date formatting.`,`- Guideline adherence, overlapping-speaker QA, and side-by-side image preference grading.`,`- Platforms: Thoth AI, Babel Audio, Toloka, OneForma (Centific), and UHRS.`]},{index:`03`,title:`ONEFORMA CERTS`,progress:`14/14`,rows:[{index:`01`,title:`Project Echo – Audio Transcription (English)`,status:`100%`},{index:`02`,title:`Project Echo – Audio Quality Evaluation`,status:`100%`},{index:`03`,title:`ISAAC – Monolingual Check Project (Vietnamese)`,status:`100%`},{index:`04`,title:`ISAAC – Language Proficiency: Reading (VI)`,status:`100%`},{index:`05`,title:`Gaia – Language Proficiency: Reading (vi-VN)`,status:`100%`},{index:`06`,title:`Navigating UHRS: A Beginner’s Guide`,status:`100%`},{index:`07`,title:`Polaris – Language Proficiency: Grammar (VI)`,status:`96%`},{index:`08`,title:`Jade – FollowUp Prompt Evaluation`,status:`95%`},{index:`09`,title:`Atlantis Fundamentals: Query Intent`,status:`92%`},{index:`10`,title:`Isaac – Translation (EN–VI)`,status:`90%`},{index:`11`,title:`Polaris – Language Proficiency: Reading (VI)`,status:`90%`},{index:`12`,title:`Jungle – VI Audio Transcription Linguistic Test`,status:`89.33%`},{index:`13`,title:`Gaia – Language Proficiency: Grammar (vi-VN)`,status:`88%`},{index:`14`,title:`Benjamin/Tantalus – Overlay Text Extraction in Video`,status:`80%`}],bullets:[`- 14/14 passed certifications on OneForma (Centific), including six 100% scores across English/Vietnamese audio QA, language proficiency, and UHRS.`,`- Covers EN/VI audio transcription & quality evaluation, Vietnamese grammar/reading proficiency, EN–VI translation, query intent, and video overlay text extraction.`]},{index:`04`,title:`EXPERIENCE LOG`,progress:`LIVE`,rows:[{index:`01`,title:`Thoth AI — Speech & Audio Annotator`,status:`NOW`},{index:`02`,title:`Babel Audio — Vietnamese Transcriber`,status:`NOV–DEC 26`},{index:`03`,title:`Toloka — AI Image Evaluator`,status:`DEC 26`},{index:`04`,title:`Prompt Testing & EN–VI Study Notes`,status:`ACTIVE`}],bullets:[`- Thoth AI (Lark): speaker sequence, North/Central/South accents, and overlapping-speech QA.`,`- Babel Audio: verbatim Vietnamese transcription, emotion rating, and {PRO:} tagging.`,`- Toloka: side-by-side image preference, prompt adherence, and visual artifact checks.`]}];function kp({src:e}){let t=pt(),[n,r]=(0,w.useState)(1),[i,a]=(0,w.useState)(!1);return(0,w.useEffect)(()=>{let e=setTimeout(()=>a(!0),80);return()=>clearTimeout(e)},[]),(0,w.useEffect)(()=>{let e=e=>{e.key===`ArrowUp`&&r(e=>Math.max(0,e-1)),e.key===`ArrowDown`&&r(e=>Math.min(Dp.length-1,e+1)),e.key===`ArrowLeft`&&t(-1),(e.key===`Escape`||e.key===`Backspace`)&&t(-1)};return window.addEventListener(`keydown`,e),()=>window.removeEventListener(`keydown`,e)},[t]),(0,Z.jsxs)(`div`,{id:`menu-screen`,children:[(0,Z.jsx)(`video`,{src:e,autoPlay:!0,loop:!0,muted:!0,playsInline:!0}),(0,Z.jsx)(`div`,{className:`resume-entry-mask`,"aria-hidden":`true`,children:(0,Z.jsx)(`video`,{className:`resume-entry-video`,src:e,autoPlay:!0,loop:!0,muted:!0,playsInline:!0})}),(0,Z.jsx)(`style`,{children:`
         @import url('https://fonts.googleapis.com/css2?family=Anton&family=Be+Vietnam+Pro:wght@400;500;600;700&family=Bebas+Neue&display=swap');
 
@@ -542,6 +564,133 @@ Please change the parent <Route path="${e}"> to <Route path="${e===`/`?`*`:`${e}
           font-size: 14px;
           line-height: 1.5;
           color: #e2f5ff;
+        }
+
+        @media (max-width: 768px) {
+          .resume-overlay {
+            position: relative;
+            inset: auto;
+            height: 100dvh;
+            overflow-y: auto;
+            pointer-events: auto;
+            display: flex;
+            flex-direction: column;
+            gap: 14px;
+            padding: 66px 14px 28px;
+            box-sizing: border-box;
+          }
+          .resume-stack {
+            position: static;
+            width: 100%;
+            transform: none;
+            display: grid;
+            grid-template-columns: 1fr 1fr;
+            gap: 8px;
+          }
+          .resume-list-tag {
+            grid-column: 1 / -1;
+            font-size: 46px;
+            margin: 0 0 2px 4px;
+          }
+          .resume-card {
+            height: 76px;
+            clip-path: polygon(0 0, 96% 0, 100% 100%, 4% 100%);
+          }
+          .resume-card-wrap.active .resume-card {
+            transform: none;
+            box-shadow: 5px 5px 0 #d63232;
+          }
+          .resume-badge {
+            width: 30px;
+            height: 38px;
+            top: 6px;
+            left: -4px;
+            border-width: 2px;
+          }
+          .resume-badge-text {
+            font-size: 20px;
+          }
+          .resume-card-inner {
+            padding: 8px 10px 8px 34px;
+          }
+          .resume-title {
+            font-size: 24px;
+            letter-spacing: 0.5px;
+          }
+          .resume-rank {
+            display: none;
+          }
+          .resume-subtitle-bar {
+            left: 34px;
+            right: 8px;
+            bottom: 8px;
+            height: 22px;
+            padding: 0 8px;
+          }
+          .resume-subtitle {
+            font-size: 13px;
+            white-space: nowrap;
+            overflow: hidden;
+            text-overflow: ellipsis;
+          }
+          .resume-detail-panel {
+            position: static;
+            width: 100%;
+            max-height: none;
+            overflow: visible;
+            padding: 14px 12px 16px;
+            clip-path: none;
+            border-radius: 10px;
+            box-sizing: border-box;
+          }
+          .resume-detail-top {
+            grid-template-columns: 44px 1fr auto;
+            min-height: 58px;
+            padding: 8px 12px;
+            gap: 8px;
+            clip-path: none;
+            border-radius: 6px;
+            box-shadow: 6px 0 0 rgba(255, 94, 136, 0.88);
+          }
+          .resume-detail-top-index,
+          .resume-detail-top-title,
+          .resume-detail-top-progress {
+            font-size: 24px;
+          }
+          .resume-detail-row {
+            grid-template-columns: 28px minmax(0, 1fr) auto;
+            gap: 8px;
+            padding: 8px 10px;
+            clip-path: none;
+            border-radius: 6px;
+          }
+          .resume-detail-row-index {
+            font-size: 18px;
+          }
+          .resume-detail-row-title {
+            font-size: 13.5px;
+            line-height: 1.35;
+            word-break: normal;
+            overflow-wrap: break-word;
+          }
+          .resume-detail-status {
+            font-size: 15px;
+            padding: 5px 8px;
+            white-space: nowrap;
+          }
+          .resume-detail-bottom {
+            margin-top: 14px;
+            padding: 12px;
+            clip-path: none;
+            border-radius: 6px;
+          }
+          .resume-detail-bottom-title {
+            font-size: 22px;
+            margin-bottom: 8px;
+          }
+          .resume-detail-bullet {
+            font-size: 13px;
+          }
         }
 
       `}),(0,Z.jsx)(`button`,{className:`resume-back-btn`,type:`button`,onClick:()=>t(-1),children:`← BACK`}),(0,Z.jsxs)(`div`,{className:`resume-overlay`,children:[(0,Z.jsxs)(`div`,{className:`resume-stack`,children:[(0,Z.jsx)(`div`,{className:`resume-list-tag${i?` mounted`:``}`,children:`LIST`}),Dp.map((e,t)=>(0,Z.jsx)(`div`,{className:`resume-card-wrap${n===t?` active`:``}${i?` mounted`:``}`,style:{transitionDelay:`${t*55}ms`},onMouseEnter:()=>{r(t)},onClick:()=>{r(t)},children:(0,Z.jsxs)(`div`,{className:`resume-card`,children:[(0,Z.jsx)(`div`,{className:`resume-badge`,children:(0,Z.jsx)(`div`,{className:`resume-badge-text`,children:e.badge})}),(0,Z.jsxs)(`div`,{className:`resume-card-inner`,children:[(0,Z.jsx)(`div`,{className:`resume-title`,children:e.title}),(0,Z.jsxs)(`div`,{className:`resume-rank`,children:[(0,Z.jsx)(`div`,{className:`resume-rank-label`,children:`RANK`}),(0,Z.jsx)(`div`,{className:`resume-rank-number`,children:e.rank})]})]}),(0,Z.jsx)(`div`,{className:`resume-subtitle-bar`,children:(0,Z.jsx)(`div`,{className:`resume-subtitle`,children:e.subtitle})})]})},e.id))]}),Op[n]&&(0,Z.jsxs)(`div`,{className:`resume-detail-panel`,children:[(0,Z.jsxs)(`div`,{className:`resume-detail-top`,children:[(0,Z.jsx)(`div`,{className:`resume-detail-top-index`,children:Op[n].index}),(0,Z.jsx)(`div`,{className:`resume-detail-top-title`,children:Op[n].title}),(0,Z.jsx)(`div`,{className:`resume-detail-top-progress`,children:Op[n].progress})]}),(0,Z.jsx)(`div`,{className:`resume-detail-list`,children:Op[n].rows.map(e=>(0,Z.jsxs)(`div`,{className:`resume-detail-row`,children:[(0,Z.jsx)(`div`,{className:`resume-detail-row-index`,children:e.index}),(0,Z.jsx)(`div`,{className:`resume-detail-row-title`,children:e.title}),(0,Z.jsx)(`div`,{className:`resume-detail-status`,children:e.status})]},e.index))}),(0,Z.jsxs)(`div`,{className:`resume-detail-bottom`,children:[(0,Z.jsx)(`div`,{className:`resume-detail-bottom-title`,children:`DETAILS`}),(0,Z.jsx)(`div`,{className:`resume-detail-bullets`,children:Op[n].bullets.map(e=>(0,Z.jsx)(`div`,{className:`resume-detail-bullet`,children:e},e))})]})]})]})]})}var Ap=[{id:`thoth`,index:`01`,org:`THOTH AI`,role:`Speech & Audio Data Annotator`,subtitle:`ASR Refine / Caption Annotation`,workspace:`Thoth AI · Collaborating via Lark workspace`,timeframe:`Now · Remote`,status:`NEW · NOW`,bullets:[`Review Vietnamese multi-speaker video and audio datasets to identify speaker sequence and classify regional accents (Northern / Hanoi, Central, Southern / Saigon) for Automatic Speech Recognition (ASR) refinement.`,`Handle edge cases such as overlapping dialogue, single-speaker clips, and non-native/foreign-tinted speech with clear QA documentation and comments.`,`Follow evolving annotation guidelines with high accuracy and submit structured QA deliverables on schedule.`],tags:[`Audio/Video Annotation`,`ASR Refinement`,`North / Central / South Accents`,`QA Documentation`,`Lark Suite`,`Spreadsheets`]},{id:`babel`,index:`02`,org:`BABEL AUDIO`,role:`Vietnamese Audio Transcriber`,subtitle:`VI-Emotion-TX-Improv`,workspace:`Babel Audio · Remote (Completed Dec 2026)`,timeframe:`Nov – Dec 2026`,status:`COMPLETED`,bullets:[`Transcribe short Vietnamese clips word-for-word from Northern and Southern speakers, fixing auto-transcript mistakes, regional words, and punctuation.`,`Tag non-speech sounds (breaths, sighs, chuckles, throat-clearing, pauses) and voice tone shifts, plus format numbers, times, and dates with {PRO:} tags.`,`Rate synthetic and recorded audio clips on whether the voice sounds natural and matches the given emotion prompt.`],tags:[`Verbatim Transcription`,`Sound & Emotion Tagging`,`{PRO:} Formatting`,`Audio Quality Rating`]},{id:`toloka`,index:`03`,org:`TOLOKA`,role:`AI Image & Data Evaluator`,subtitle:`Side-by-Side Preference QA`,workspace:`Toloka · Remote`,timeframe:`Dec 2026 – Present`,status:`ACTIVE`,bullets:[`Evaluate AI-generated and edited images in side-by-side preference tasks (“Which image is better?”), assessing visual quality, prompt adherence, and artifacts.`,`Complete platform onboarding, quality checks, and mobile/desktop data collection workflows according to project rubrics.`],tags:[`Side-by-Side Image QA`,`Prompt Adherence`,`Artifact Detection`,`Rubric Grading`]},{id:`prompt`,index:`04`,org:`PROMPT QA`,role:`AI Prompt Testing & Fact-Checking`,subtitle:`Independent / Study Workflow`,workspace:`ChatGPT & Gemini Evaluation`,timeframe:`2026 – Present`,status:`ACTIVE`,bullets:[`Test different prompt phrasings on ChatGPT and Gemini for coursework, checking answers line by line against textbooks to spot wrong facts or made-up details.`],tags:[`Prompt Testing`,`Fact-Checking`,`Hallucination Detection`]},{id:`iuh`,index:`05`,org:`IUH STUDY`,role:`EN–VI Study Notes & Proofreading`,subtitle:`Industrial University of Ho Chi Minh City`,workspace:`IUH Study Groups · Mechanical Engineering`,timeframe:`2026 – 2031`,status:`ACTIVE`,bullets:[`Read English engineering materials and write clear Vietnamese study notes; proofread group essays and lab reports for grammar, punctuation, and grading rubrics.`],tags:[`EN–VI Translation`,`Proofreading`,`Technical Notes`,`Rubric Review`]}];function jp({src:e}){let t=pt(),[n,r]=(0,w.useState)(0),[i,a]=(0,w.useState)(!1);(0,w.useEffect)(()=>{let e=setTimeout(()=>a(!0),60);return()=>clearTimeout(e)},[]),(0,w.useEffect)(()=>{let e=e=>{e.key===`ArrowUp`&&r(e=>Math.max(0,e-1)),e.key===`ArrowDown`&&r(e=>Math.min(Ap.length-1,e+1)),(e.key===`ArrowLeft`||e.key===`Escape`||e.key===`Backspace`)&&t(-1)};return window.addEventListener(`keydown`,e),()=>window.removeEventListener(`keydown`,e)},[t]);let o=Ap[n];return(0,Z.jsxs)(`div`,{id:`menu-screen`,children:[(0,Z.jsx)(`video`,{src:e,autoPlay:!0,loop:!0,muted:!0,playsInline:!0}),(0,Z.jsx)(`div`,{className:`exp-veil`,"aria-hidden":`true`}),(0,Z.jsx)(`style`,{children:`
@@ -1342,12 +1491,115 @@ Please change the parent <Route path="${e}"> to <Route path="${e===`/`?`*`:`${e}
           font-size: 13px; letter-spacing: 2px;
           color: rgba(255,255,255,0.22);
         }
+        .sc-info-list {
+          display: contents;
+        }
+
         .sc-footer-key {
           border: 1px solid rgba(255,255,255,0.15);
           border-radius: 3px;
           padding: 1px 6px; font-size: 11px;
         }
-      `}),(0,Z.jsx)(`button`,{className:`sc-back-btn`,type:`button`,onClick:()=>d(-1),children:`← BACK`}),(0,Z.jsx)(`div`,{className:`sc-root`,role:`navigation`,children:qp.map((r,i)=>(0,Z.jsxs)(`div`,{className:`sc-bar-outer${e===i?` active`:``}${n?` mounted`:``}`,onClick:()=>{e===i?u(r.href,0):t(i)},onMouseEnter:()=>t(i),children:[(0,Z.jsx)(`div`,{className:`sc-bar-red`}),(0,Z.jsxs)(`div`,{className:`sc-bar`,children:[(0,Z.jsx)(`img`,{className:`sc-char`,src:Gp[i],alt:``}),(0,Z.jsx)(`div`,{className:`sc-bar-fill`}),(0,Z.jsx)(`div`,{className:`sc-bar-shade`}),(0,Z.jsxs)(`div`,{className:`sc-bar-content`,children:[(0,Z.jsx)(`div`,{className:`sc-role`,children:Kp[i].text}),(0,Z.jsx)(`div`,{className:`sc-main`,children:(0,Z.jsxs)(`div`,{className:`sc-main-top`,children:[(0,Z.jsx)(`div`,{className:`sc-icon`,children:r.icon}),(0,Z.jsx)(`div`,{className:`sc-label`,children:r.label})]})}),(0,Z.jsx)(`div`,{className:`sc-stats`,children:r.stats.map(e=>(0,Z.jsxs)(`div`,{className:`sc-stat`,children:[(0,Z.jsxs)(`div`,{className:`sc-stat-top`,children:[(0,Z.jsx)(`span`,{className:`sc-stat-tag`,style:{color:e.color,borderColor:e.color},children:e.tag}),(0,Z.jsx)(`span`,{className:`sc-stat-num`,children:e.value})]}),(0,Z.jsxs)(`div`,{className:`sc-stat-bars`,children:[(0,Z.jsx)(`div`,{className:`sc-stat-bar-color`,style:{background:e.color}}),(0,Z.jsx)(`div`,{className:`sc-stat-bar-black`})]})]},e.tag))})]})]})]},r.id))}),n&&(0,Z.jsxs)(`div`,{className:`sc-right-nav`,children:[(0,Z.jsx)(`span`,{className:`sc-nav-arrow left`,children:`◀`}),(0,Z.jsx)(`span`,{className:`sc-nav-btn`,children:`LB`}),(0,Z.jsx)(`span`,{className:`sc-nav-label`,children:qp[e].label}),(0,Z.jsx)(`span`,{className:`sc-nav-btn`,children:`RB`}),(0,Z.jsx)(`span`,{className:`sc-nav-arrow right`,children:`▶`})]},e),n&&Array.from({length:qp[e].bars}).map((t,n)=>(0,Z.jsxs)(`div`,{className:`sc-info-bar-wrap${i===n?` selected`:``}`,style:{top:`${155+n*52}px`,animationDelay:`${n*50}ms`},onClick:()=>{a(n),u(qp[e].links[n],n)},onMouseEnter:()=>a(n),children:[qp[e].newBars.includes(n)&&(0,Z.jsx)(`img`,{className:`sc-info-bar-new`,src:`/assets/newsign-Dnb_rKJG.png`,alt:``}),(0,Z.jsxs)(`div`,{className:`sc-info-bar`,children:[(0,Z.jsx)(`img`,{className:`sc-info-bar-icon`,src:qp[e].barIcon,alt:``}),(0,Z.jsx)(`span`,{className:`sc-info-bar-text`,children:qp[e].titles[n]}),(0,Z.jsx)(`span`,{className:`sc-info-bar-box`,children:qp[e].boxLabels?qp[e].boxLabels[n]:qp[e].boxLabel}),(0,Z.jsx)(`span`,{className:`sc-info-bar-count`,children:qp[e].id===`email`&&c===n?`COPIED!`:qp[e].counts[n]})]})]},`bar-${e}-${n}`)),(0,Z.jsxs)(`div`,{className:`sc-footer${n?` mounted`:``}`,children:[(0,Z.jsxs)(`div`,{className:`sc-footer-row`,children:[(0,Z.jsx)(`span`,{className:`sc-footer-key`,children:`↑↓`}),(0,Z.jsx)(`span`,{children:`SELECT`})]}),(0,Z.jsxs)(`div`,{className:`sc-footer-row`,children:[(0,Z.jsx)(`span`,{className:`sc-footer-key`,children:`↵`}),(0,Z.jsx)(`span`,{children:`OPEN`})]}),(0,Z.jsxs)(`div`,{className:`sc-footer-row`,children:[(0,Z.jsx)(`span`,{className:`sc-footer-key`,children:`ESC`}),(0,Z.jsx)(`span`,{children:`BACK`})]})]})]})}var Yp=`/assets/mainm-Dt0EWjBj.jpeg`,Xp=`/assets/mainm2-DzPik5aQ.jpeg`,Zp=`/assets/mainf-BHecycgQ.jpeg`,Qp=[zp,Bp,Vp],$p=[Yp,Xp,Zp],em=[{upper:[`Name: Nhâm Sỹ Quân (Moris)`,`Location: TP. Hồ Chí Minh, Việt Nam`],lower:`Industrial University of Ho Chi Minh City (IUH) — Mechanical Engineering`},{upper:[`Thoth AI — Speech & Audio Data Annotator`,`Babel Audio — Vietnamese Verbatim Transcription & Emotion QA`,`Toloka — AI Image & Side-by-Side Preference Evaluator`],lower:`Remote AI Training · ASR Refinement · Linguistic QA`},{upper:[`Vietnamese (Native): Northern, Central & Southern Accents`,`English (B2–C1): Reading, Writing & EN–VI Translation QA`,`14 Passed OneForma (Centific) Certifications (2026)`],lower:`nsqnpt12012809@gmail.com · 0328 628 108 · linkedin.com/in/syzqan`}],tm=[{text:`LEADER`,color:`#e8c100`,bg:`rgba(232,193,0,0.12)`,border:`rgba(232,193,0,0.5)`},{text:`PARTY`,color:`#4a8fff`,bg:`rgba(74,143,255,0.12)`,border:`rgba(74,143,255,0.5)`},{text:`PARTY`,color:`#4a8fff`,bg:`rgba(74,143,255,0.12)`,border:`rgba(74,143,255,0.5)`}],nm=[{id:`twitch`,label:`ABOUT ME`,handle:`@yourname`,href:`https://twitch.tv/yourname`,icon:`ðŸŽ®`,barIcon:Hp,bars:1,newBars:[0],counts:[`56`],links:[`twitch.tv/videos/2041837265`],stats:[{tag:`FOL`,value:`1.2K`,color:`#9147ff`},{tag:`VWR`,value:`042`,color:`#bf94ff`}]},{id:`instagram`,label:`AI EXPERIENCE`,handle:`@yourhandle`,href:`https://instagram.com/yourhandle`,icon:`ðŸ“·`,barIcon:Up,bars:5,newBars:[1,2],counts:[`3.4M`,`2.5M`,`676K`,`412K`,`198K`],links:[`instagram.com/p/C4xQmRrNk2a`,`instagram.com/p/C3wLpBsOj7f`,`instagram.com/reel/C2vKoArMi6e`,`instagram.com/p/C1uJnZqLh5d`,`instagram.com/reel/C0tImYpKg4c`],stats:[{tag:`FOL`,value:`3.4K`,color:`#e1306c`},{tag:`PST`,value:`128`,color:`#f77737`}]},{id:`tiktok`,label:`SKILLS & CERTS`,handle:`@yourhandle`,href:`https://tiktok.com/@yourhandle`,icon:`ðŸŽµ`,barIcon:Wp,bars:7,newBars:[0,3,5,6],counts:[`5.1M`,`3.7M`,`2.2M`,`1.4M`,`831K`,`490K`,`217K`],links:[`tiktok.com/@yourhandle/video/7318492016374859054`,`tiktok.com/@yourhandle/video/7305837261940183342`,`tiktok.com/@yourhandle/video/7291046385720348974`,`tiktok.com/@yourhandle/video/7278392047163820334`,`tiktok.com/@yourhandle/video/7264819203847165742`,`tiktok.com/@yourhandle/video/7251047382916430126`,`tiktok.com/@yourhandle/video/7237294018463851822`],stats:[{tag:`FOL`,value:`8.9K`,color:`#00f2ea`},{tag:`LKS`,value:`52K`,color:`#ff0050`}]}];function rm(){let[e,t]=(0,w.useState)(0),[n,r]=(0,w.useState)(!1),[i,a]=(0,w.useState)(!1),o=pt();return(0,w.useEffect)(()=>{let e=setTimeout(()=>r(!0),60);return()=>clearTimeout(e)},[]),(0,w.useEffect)(()=>{let e=e=>{e.key===`ArrowUp`&&t(e=>Math.max(0,e-1)),e.key===`ArrowDown`&&t(e=>Math.min(nm.length-1,e+1)),e.key===`Enter`&&a(!0),e.key===`ArrowRight`&&a(!0),e.key===`ArrowLeft`&&(i?a(!1):o(-1)),(e.key===`Escape`||e.key===`Backspace`)&&o(-1)};return window.addEventListener(`keydown`,e),()=>window.removeEventListener(`keydown`,e)},[e,o,i]),(0,Z.jsxs)(`div`,{id:`menu-screen`,children:[(0,Z.jsx)(`video`,{src:Cp,autoPlay:!0,loop:!0,muted:!0,playsInline:!0}),i&&(0,Z.jsx)(`div`,{className:`sc-dim`,onClick:()=>a(!1)},`dim-${e}`),i&&(0,Z.jsxs)(`div`,{className:`sc-reveal-panel${n?` mounted`:``}`,children:[(0,Z.jsx)(`div`,{className:`sc-reveal-upper-bar`,children:em[e].upper.map(e=>(0,Z.jsx)(`div`,{className:`sc-reveal-upper-line`,children:e},e))}),(0,Z.jsx)(`div`,{className:`sc-reveal-lower-bar`,children:em[e].lower})]},`panel-${e}`),i&&(0,Z.jsxs)(`div`,{className:`sc-right-nav`,children:[(0,Z.jsxs)(`button`,{type:`button`,className:`sc-nav-btn`,style:{pointerEvents:`auto`,cursor:`pointer`},onClick:()=>t(e=>(e+nm.length-1)%nm.length),"aria-label":`Previous`,children:[(0,Z.jsx)(`span`,{className:`sc-nav-arrow left`,children:`◀`}),` LB`]}),(0,Z.jsx)(`span`,{className:`sc-nav-dot`}),(0,Z.jsxs)(`button`,{type:`button`,className:`sc-nav-btn`,style:{pointerEvents:`auto`,cursor:`pointer`},onClick:()=>t(e=>(e+1)%nm.length),"aria-label":`Next`,children:[`RB `,(0,Z.jsx)(`span`,{className:`sc-nav-arrow right`,children:`▶`})]})]},`nav-${e}`),i&&(0,Z.jsx)(`div`,{className:`sc-main-portrait-shell${n?` mounted`:``}`,children:(0,Z.jsx)(`img`,{className:`sc-main-portrait`,src:$p[e],alt:``})},`portrait-${e}`),(0,Z.jsx)(`style`,{children:`
+
+        @media (max-width: 768px) {
+          .sc-root {
+            position: relative;
+            inset: auto;
+            width: 100%;
+            padding: 74px 12px 10px;
+            gap: 8px;
+            justify-content: flex-start;
+            pointer-events: auto;
+          }
+          .sc-bar-outer {
+            width: 100%;
+            height: 64px;
+          }
+          .sc-bar-outer.active .sc-bar,
+          .sc-bar-outer.active .sc-bar-red {
+            height: 64px;
+          }
+          .sc-bar,
+          .sc-bar-red {
+            width: 100%;
+            height: 64px;
+          }
+          .sc-role {
+            font-size: 28px;
+            padding: 0 6px 0 4px;
+          }
+          .sc-char {
+            left: 66px;
+            max-width: 82px;
+          }
+          .sc-main {
+            padding-left: 86px;
+            align-items: flex-start;
+          }
+          .sc-icon {
+            display: none;
+          }
+          .sc-label {
+            font-size: 24px;
+            letter-spacing: 2px;
+          }
+          .sc-stats,
+          .sc-right-nav,
+          .sc-footer {
+            display: none;
+          }
+          .sc-info-list {
+            position: relative;
+            z-index: 20;
+            display: flex;
+            flex-direction: column;
+            gap: 10px;
+            padding: 10px 12px 28px;
+            width: 100%;
+            box-sizing: border-box;
+          }
+          .sc-info-bar-wrap {
+            position: relative !important;
+            top: auto !important;
+            left: auto !important;
+            right: auto !important;
+            width: 100%;
+            height: 50px;
+            background: rgba(255,255,255,0.95);
+            border-radius: 8px;
+            box-shadow: 0 6px 18px rgba(0,0,0,0.35);
+          }
+          .sc-info-bar-wrap.selected {
+            background: #fff;
+            padding: 0;
+            box-shadow: 0 0 0 2px #c4001a, 0 8px 20px rgba(0,0,0,0.45);
+          }
+          .sc-info-bar-icon {
+            display: none;
+          }
+          .sc-info-bar-text {
+            font-size: 13.5px;
+            margin-left: 12px;
+          }
+          .sc-info-bar-box {
+            font-size: 15px;
+            padding: 0 8px;
+            height: 28px;
+            margin-right: 4px;
+          }
+          .sc-info-bar-count {
+            font-size: 16px;
+            margin-right: 12px;
+            margin-left: 4px;
+          }
+          .sc-info-bar-new {
+            left: 4px;
+            top: -10px;
+            bottom: auto;
+            height: 20px;
+          }
+        }
+      `}),(0,Z.jsx)(`button`,{className:`sc-back-btn`,type:`button`,onClick:()=>d(-1),children:`← BACK`}),(0,Z.jsx)(`div`,{className:`sc-root`,role:`navigation`,children:qp.map((r,i)=>(0,Z.jsxs)(`div`,{className:`sc-bar-outer${e===i?` active`:``}${n?` mounted`:``}`,onClick:()=>{e===i?u(r.href,0):t(i)},onMouseEnter:()=>t(i),children:[(0,Z.jsx)(`div`,{className:`sc-bar-red`}),(0,Z.jsxs)(`div`,{className:`sc-bar`,children:[(0,Z.jsx)(`img`,{className:`sc-char`,src:Gp[i],alt:``}),(0,Z.jsx)(`div`,{className:`sc-bar-fill`}),(0,Z.jsx)(`div`,{className:`sc-bar-shade`}),(0,Z.jsxs)(`div`,{className:`sc-bar-content`,children:[(0,Z.jsx)(`div`,{className:`sc-role`,children:Kp[i].text}),(0,Z.jsx)(`div`,{className:`sc-main`,children:(0,Z.jsxs)(`div`,{className:`sc-main-top`,children:[(0,Z.jsx)(`div`,{className:`sc-icon`,children:r.icon}),(0,Z.jsx)(`div`,{className:`sc-label`,children:r.label})]})}),(0,Z.jsx)(`div`,{className:`sc-stats`,children:r.stats.map(e=>(0,Z.jsxs)(`div`,{className:`sc-stat`,children:[(0,Z.jsxs)(`div`,{className:`sc-stat-top`,children:[(0,Z.jsx)(`span`,{className:`sc-stat-tag`,style:{color:e.color,borderColor:e.color},children:e.tag}),(0,Z.jsx)(`span`,{className:`sc-stat-num`,children:e.value})]}),(0,Z.jsxs)(`div`,{className:`sc-stat-bars`,children:[(0,Z.jsx)(`div`,{className:`sc-stat-bar-color`,style:{background:e.color}}),(0,Z.jsx)(`div`,{className:`sc-stat-bar-black`})]})]},e.tag))})]})]})]},r.id))}),n&&(0,Z.jsxs)(`div`,{className:`sc-right-nav`,children:[(0,Z.jsx)(`span`,{className:`sc-nav-arrow left`,children:`◀︎`}),(0,Z.jsx)(`span`,{className:`sc-nav-btn`,children:`LB`}),(0,Z.jsx)(`span`,{className:`sc-nav-label`,children:qp[e].label}),(0,Z.jsx)(`span`,{className:`sc-nav-btn`,children:`RB`}),(0,Z.jsx)(`span`,{className:`sc-nav-arrow right`,children:`▶︎`})]},e),n&&(0,Z.jsx)(`div`,{className:`sc-info-list`,children:Array.from({length:qp[e].bars}).map((t,n)=>(0,Z.jsxs)(`div`,{className:`sc-info-bar-wrap${i===n?` selected`:``}`,style:{top:`${155+n*52}px`,animationDelay:`${n*50}ms`},onClick:()=>{a(n),u(qp[e].links[n],n)},onMouseEnter:()=>a(n),children:[qp[e].newBars.includes(n)&&(0,Z.jsx)(`img`,{className:`sc-info-bar-new`,src:`/assets/newsign-Dnb_rKJG.png`,alt:``}),(0,Z.jsxs)(`div`,{className:`sc-info-bar`,children:[(0,Z.jsx)(`img`,{className:`sc-info-bar-icon`,src:qp[e].barIcon,alt:``}),(0,Z.jsx)(`span`,{className:`sc-info-bar-text`,children:qp[e].titles[n]}),(0,Z.jsx)(`span`,{className:`sc-info-bar-box`,children:qp[e].boxLabels?qp[e].boxLabels[n]:qp[e].boxLabel}),(0,Z.jsx)(`span`,{className:`sc-info-bar-count`,children:qp[e].id===`email`&&c===n?`COPIED!`:qp[e].counts[n]})]})]},`bar-${e}-${n}`))}),(0,Z.jsxs)(`div`,{className:`sc-footer${n?` mounted`:``}`,children:[(0,Z.jsxs)(`div`,{className:`sc-footer-row`,children:[(0,Z.jsx)(`span`,{className:`sc-footer-key`,children:`↑↓`}),(0,Z.jsx)(`span`,{children:`SELECT`})]}),(0,Z.jsxs)(`div`,{className:`sc-footer-row`,children:[(0,Z.jsx)(`span`,{className:`sc-footer-key`,children:`↵`}),(0,Z.jsx)(`span`,{children:`OPEN`})]}),(0,Z.jsxs)(`div`,{className:`sc-footer-row`,children:[(0,Z.jsx)(`span`,{className:`sc-footer-key`,children:`ESC`}),(0,Z.jsx)(`span`,{children:`BACK`})]})]})]})}var Yp=`/assets/mainm-Dt0EWjBj.jpeg`,Xp=`/assets/mainm2-DzPik5aQ.jpeg`,Zp=`/assets/mainf-BHecycgQ.jpeg`,Qp=[zp,Bp,Vp],$p=[Yp,Xp,Zp],em=[{upper:[`Name: Nhâm Sỹ Quân (Moris)`,`Location: TP. Hồ Chí Minh, Việt Nam`],lower:`Industrial University of Ho Chi Minh City (IUH) — Mechanical Engineering`},{upper:[`Thoth AI — Speech & Audio Data Annotator`,`Babel Audio — Vietnamese Verbatim Transcription & Emotion QA`,`Toloka — AI Image & Side-by-Side Preference Evaluator`],lower:`Remote AI Training · ASR Refinement · Linguistic QA`},{upper:[`Vietnamese (Native): Northern, Central & Southern Accents`,`English (B2–C1): Reading, Writing & EN–VI Translation QA`,`14 Passed OneForma (Centific) Certifications (2026)`],lower:`nsqnpt12012809@gmail.com · 0328 628 108 · linkedin.com/in/syzqan`}],tm=[{text:`LEADER`,color:`#e8c100`,bg:`rgba(232,193,0,0.12)`,border:`rgba(232,193,0,0.5)`},{text:`PARTY`,color:`#4a8fff`,bg:`rgba(74,143,255,0.12)`,border:`rgba(74,143,255,0.5)`},{text:`PARTY`,color:`#4a8fff`,bg:`rgba(74,143,255,0.12)`,border:`rgba(74,143,255,0.5)`}],nm=[{id:`twitch`,label:`ABOUT ME`,handle:`@yourname`,href:`https://twitch.tv/yourname`,icon:`ðŸŽ®`,barIcon:Hp,bars:1,newBars:[0],counts:[`56`],links:[`twitch.tv/videos/2041837265`],stats:[{tag:`FOL`,value:`1.2K`,color:`#9147ff`},{tag:`VWR`,value:`042`,color:`#bf94ff`}]},{id:`instagram`,label:`AI EXPERIENCE`,handle:`@yourhandle`,href:`https://instagram.com/yourhandle`,icon:`ðŸ“·`,barIcon:Up,bars:5,newBars:[1,2],counts:[`3.4M`,`2.5M`,`676K`,`412K`,`198K`],links:[`instagram.com/p/C4xQmRrNk2a`,`instagram.com/p/C3wLpBsOj7f`,`instagram.com/reel/C2vKoArMi6e`,`instagram.com/p/C1uJnZqLh5d`,`instagram.com/reel/C0tImYpKg4c`],stats:[{tag:`FOL`,value:`3.4K`,color:`#e1306c`},{tag:`PST`,value:`128`,color:`#f77737`}]},{id:`tiktok`,label:`SKILLS & CERTS`,handle:`@yourhandle`,href:`https://tiktok.com/@yourhandle`,icon:`ðŸŽµ`,barIcon:Wp,bars:7,newBars:[0,3,5,6],counts:[`5.1M`,`3.7M`,`2.2M`,`1.4M`,`831K`,`490K`,`217K`],links:[`tiktok.com/@yourhandle/video/7318492016374859054`,`tiktok.com/@yourhandle/video/7305837261940183342`,`tiktok.com/@yourhandle/video/7291046385720348974`,`tiktok.com/@yourhandle/video/7278392047163820334`,`tiktok.com/@yourhandle/video/7264819203847165742`,`tiktok.com/@yourhandle/video/7251047382916430126`,`tiktok.com/@yourhandle/video/7237294018463851822`],stats:[{tag:`FOL`,value:`8.9K`,color:`#00f2ea`},{tag:`LKS`,value:`52K`,color:`#ff0050`}]}];function rm(){let[e,t]=(0,w.useState)(0),[n,r]=(0,w.useState)(!1),[i,a]=(0,w.useState)(!1),o=pt();return(0,w.useEffect)(()=>{let e=setTimeout(()=>r(!0),60);return()=>clearTimeout(e)},[]),(0,w.useEffect)(()=>{let e=e=>{e.key===`ArrowUp`&&t(e=>Math.max(0,e-1)),e.key===`ArrowDown`&&t(e=>Math.min(nm.length-1,e+1)),e.key===`Enter`&&a(!0),e.key===`ArrowRight`&&a(!0),e.key===`ArrowLeft`&&(i?a(!1):o(-1)),(e.key===`Escape`||e.key===`Backspace`)&&o(-1)};return window.addEventListener(`keydown`,e),()=>window.removeEventListener(`keydown`,e)},[e,o,i]),(0,Z.jsxs)(`div`,{id:`menu-screen`,children:[(0,Z.jsx)(`video`,{src:Cp,autoPlay:!0,loop:!0,muted:!0,playsInline:!0}),i&&(0,Z.jsx)(`div`,{className:`sc-dim`,onClick:()=>a(!1)},`dim-${e}`),i&&(0,Z.jsxs)(`div`,{className:`sc-reveal-panel${n?` mounted`:``}`,children:[(0,Z.jsx)(`div`,{className:`sc-reveal-upper-bar`,children:em[e].upper.map(e=>(0,Z.jsx)(`div`,{className:`sc-reveal-upper-line`,children:e},e))}),(0,Z.jsx)(`div`,{className:`sc-reveal-lower-bar`,children:em[e].lower})]},`panel-${e}`),i&&(0,Z.jsxs)(`div`,{className:`sc-right-nav`,children:[(0,Z.jsxs)(`button`,{type:`button`,className:`sc-nav-btn`,style:{pointerEvents:`auto`,cursor:`pointer`},onClick:()=>t(e=>(e+nm.length-1)%nm.length),"aria-label":`Previous`,children:[(0,Z.jsx)(`span`,{className:`sc-nav-arrow left`,children:`◀︎`}),` LB`]}),(0,Z.jsx)(`span`,{className:`sc-nav-dot`}),(0,Z.jsxs)(`button`,{type:`button`,className:`sc-nav-btn`,style:{pointerEvents:`auto`,cursor:`pointer`},onClick:()=>t(e=>(e+1)%nm.length),"aria-label":`Next`,children:[`RB `,(0,Z.jsx)(`span`,{className:`sc-nav-arrow right`,children:`▶︎`})]})]},`nav-${e}`),i&&(0,Z.jsx)(`div`,{className:`sc-main-portrait-shell${n?` mounted`:``}`,children:(0,Z.jsx)(`img`,{className:`sc-main-portrait`,src:$p[e],alt:``})},`portrait-${e}`),(0,Z.jsx)(`style`,{children:`
         @import url('https://fonts.googleapis.com/css2?family=Be+Vietnam+Pro:wght@400;500;600;700&family=Bebas+Neue&family=Barlow+Condensed:ital,wght@0,400;0,700;1,700&display=swap');
 
         .sc-root {
@@ -1856,5 +2108,117 @@ Please change the parent <Route path="${e}"> to <Route path="${e===`/`?`*`:`${e}
           border: 1px solid rgba(255,255,255,0.15);
           border-radius: 3px;
           padding: 1px 6px; font-size: 11px;
+        }
+
+        @media (max-width: 768px) {
+          .sc-footer {
+            display: none;
+          }
+          .sc-bar,
+          .sc-bar-red {
+            width: 92vw;
+          }
+          .sc-bar-outer {
+            height: 76px;
+          }
+          .sc-bar-outer.active .sc-bar,
+          .sc-bar-outer.active .sc-bar-red {
+            height: 72px;
+          }
+          .sc-role {
+            font-size: 32px;
+            padding: 0 8px 0 4px;
+          }
+          .sc-char {
+            left: 72px;
+            max-width: 96px;
+          }
+          .sc-main {
+            padding-left: 96px;
+            align-items: flex-start;
+          }
+          .sc-label {
+            font-size: 24px;
+            letter-spacing: 2px;
+          }
+          .sc-main-portrait-shell {
+            width: 100vw;
+            right: 0;
+            opacity: 0.28 !important;
+            transform: none !important;
+            animation: none !important;
+          }
+          .sc-main-portrait {
+            transform: none;
+            object-position: center top;
+          }
+          .sc-right-nav {
+            top: 18px;
+            right: 14px;
+            left: auto;
+            transform: none;
+            animation: none;
+            gap: 4px;
+          }
+          .sc-right-nav .sc-nav-btn {
+            font-size: 34px;
+            -webkit-text-stroke: 1.2px #000;
+          }
+          .sc-right-nav .sc-nav-dot {
+            width: 8px;
+            height: 8px;
+            margin: 0 4px;
+          }
+          .sc-right-nav .sc-nav-arrow {
+            font-size: 16px;
+          }
+          .sc-reveal-panel,
+          .sc-reveal-panel.mounted {
+            position: fixed;
+            top: auto;
+            bottom: 24px;
+            left: 4vw;
+            right: 4vw;
+            width: 92vw;
+            height: auto;
+            max-height: 74dvh;
+            overflow-y: auto;
+            transform: none !important;
+            animation: none !important;
+            opacity: 0.97;
+            clip-path: none;
+            border-radius: 10px;
+            padding: 18px 14px 16px;
+            box-shadow: 0 12px 32px rgba(0,0,0,0.65);
+            pointer-events: auto;
+          }
+          .sc-reveal-panel::before {
+            clip-path: none;
+            height: 6px;
+          }
+          .sc-reveal-upper-bar {
+            position: static;
+            width: 100%;
+            height: auto;
+            padding: 16px 16px;
+            clip-path: none;
+            border-radius: 8px;
+            gap: 10px;
+          }
+          .sc-reveal-upper-line {
+            font-size: 15px;
+            line-height: 1.45;
+          }
+          .sc-reveal-lower-bar {
+            position: static;
+            width: 100%;
+            min-height: auto;
+            margin-top: 10px;
+            padding: 12px 16px;
+            clip-path: none;
+            border-radius: 8px;
+            font-size: 13.5px;
+            word-break: break-word;
+          }
         }
       `}),(0,Z.jsx)(`button`,{className:`sc-back-btn`,type:`button`,onClick:()=>i?a(!1):o(-1),children:`← BACK`}),(0,Z.jsx)(`div`,{className:`sc-root`,role:`navigation`,children:nm.map((r,i)=>(0,Z.jsxs)(`div`,{className:`sc-bar-outer${e===i?` active`:``}${n?` mounted`:``}`,onClick:()=>{t(i),a(!0)},onMouseEnter:()=>{t(i)},children:[(0,Z.jsx)(`div`,{className:`sc-bar-red`}),(0,Z.jsxs)(`div`,{className:`sc-bar`,children:[(0,Z.jsx)(`img`,{className:`sc-char`,src:Qp[i],alt:``}),(0,Z.jsx)(`div`,{className:`sc-bar-fill`}),(0,Z.jsx)(`div`,{className:`sc-bar-shade`}),(0,Z.jsxs)(`div`,{className:`sc-bar-content`,children:[(0,Z.jsx)(`div`,{className:`sc-role`,children:tm[i].text}),(0,Z.jsx)(`div`,{className:`sc-main`,children:(0,Z.jsx)(`div`,{className:`sc-main-top`,children:(0,Z.jsx)(`div`,{className:`sc-label`,children:r.label})})})]})]})]},r.id))}),(0,Z.jsxs)(`div`,{className:`sc-footer${n?` mounted`:``}`,children:[(0,Z.jsxs)(`div`,{className:`sc-footer-row`,children:[(0,Z.jsx)(`span`,{className:`sc-footer-key`,children:`↑↓`}),(0,Z.jsx)(`span`,{children:`SELECT`})]}),(0,Z.jsxs)(`div`,{className:`sc-footer-row`,children:[(0,Z.jsx)(`span`,{className:`sc-footer-key`,children:`↵`}),(0,Z.jsx)(`span`,{children:`REVEAL`})]}),(0,Z.jsxs)(`div`,{className:`sc-footer-row`,children:[(0,Z.jsx)(`span`,{className:`sc-footer-key`,children:`ESC`}),(0,Z.jsx)(`span`,{children:`BACK`})]})]})]})}function im(){let e=pt();return(0,Z.jsxs)(`div`,{id:`menu-screen`,children:[(0,Z.jsx)(`video`,{src:Cp,autoPlay:!0,loop:!0,muted:!0,playsInline:!0}),(0,Z.jsx)(Ep,{onNavigate:t=>{if(t===`cv`){window.open(`/Moris_Resume.pdf`,`_blank`);return}e(`/${t}`)}})]})}function am(){let e=ut();return(0,Z.jsx)(Ed,{mode:`wait`,children:(0,Z.jsxs)(Bt,{location:e,children:[(0,Z.jsx)(Rt,{path:`/`,element:(0,Z.jsx)(Rp,{children:(0,Z.jsx)(im,{})})}),(0,Z.jsx)(Rt,{path:`/about`,element:(0,Z.jsx)(Rp,{variant:`about`,children:(0,Z.jsx)(rm,{})})}),(0,Z.jsx)(Rt,{path:`/resume`,element:(0,Z.jsx)(Rp,{children:(0,Z.jsx)(kp,{src:Cp})})}),(0,Z.jsx)(Rt,{path:`/experience`,element:(0,Z.jsx)(Rp,{children:(0,Z.jsx)(jp,{src:Cp})})}),(0,Z.jsx)(Rt,{path:`/socials`,element:(0,Z.jsx)(Rp,{variant:`socials`,children:(0,Z.jsx)(Jp,{})})}),(0,Z.jsx)(Rt,{path:`*`,element:(0,Z.jsx)(Rp,{children:(0,Z.jsx)(im,{})})})]},e.pathname)})}function om(){return(0,Z.jsx)(am,{})}(0,Yn.createRoot)(document.getElementById(`root`)).render((0,Z.jsx)(w.StrictMode,{children:(0,Z.jsx)(On,{children:(0,Z.jsx)(om,{})})}));
